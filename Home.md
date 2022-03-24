@@ -1,4 +1,10 @@
-Wiki is WIP
-This is the homepage for AoF wiki
+## **Art of Forging: An Introduction**
 
-Some cool introductory stuff here
+Greetings! Welcome to the Art of Forging GitHub
+Here you will almost all the documentation you need to file issues, suggestions, or even use the mod as a reference for your own addons!
+
+There will be pages for how most modules work, how to craft/find scrolls, and other information tidbits that might suit your interests
+
+I will also be posting some AoF lore documentation and/or roadmaps, but I will see where that goes for now.
+
+Stay safe and drink water :)
