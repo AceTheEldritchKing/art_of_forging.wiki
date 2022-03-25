@@ -10,6 +10,7 @@ I will also be posting some AoF lore documentation and/or roadmaps, but I will s
 Stay safe and drink water :)
 
 ## List Of Available Modules
+* [Bow Staves](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Bow-Staves)
 
 ## List Of Scrolls And Recipes
 
