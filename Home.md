@@ -8,3 +8,9 @@ There will be pages for how most modules work, how to craft/find scrolls, and ot
 I will also be posting some AoF lore documentation and/or roadmaps, but I will see where that goes for now.
 
 Stay safe and drink water :)
+
+## List Of Available Modules
+
+## List Of Scrolls And Recipes
+
+## Misc
