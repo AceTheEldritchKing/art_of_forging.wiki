@@ -13,6 +13,7 @@ Stay safe and drink water :)
 * [Bow Staves](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Bow-Staves)
 * [Double Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Double-Modules)
 * [Single Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Single-Modules)
+* [Sword Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Sword-Modules)
 
 ## List Of Scrolls And Recipes
 
