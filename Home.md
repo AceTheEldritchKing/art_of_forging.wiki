@@ -19,3 +19,4 @@ Stay safe and drink water :)
 * [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
 
 ## Misc
+* [Misc](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Misc)
