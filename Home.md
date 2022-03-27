@@ -16,6 +16,6 @@ Stay safe and drink water :)
 * [Sword Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Sword-Modules)
 
 ## List Of Scrolls And Recipes
-* [https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls](Scrolls)
+* [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
 
 ## Misc
