@@ -1,4 +1,4 @@
-### All Double Modules
+## All Double Modules
 
 ### Tomahawk Head
 The tomahawk is a throwing axe module. It can be only be crafted on the left head of the double module, and only requires one material item to craft.
