@@ -14,9 +14,13 @@ Stay safe and drink water :)
 * [Double Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Double-Modules)
 * [Single Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Single-Modules)
 * [Sword Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Sword-Modules)
+* [Crossbow Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Crossbow-Modules)
 
 ## List Of Scrolls And Recipes
 * [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
 
 ## Misc
 * [Misc](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Misc)
+
+## AoF Tutorial
+WIP
