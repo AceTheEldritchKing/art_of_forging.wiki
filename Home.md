@@ -25,5 +25,8 @@ Stay safe and drink water :)
 ## Misc
 * [Misc](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Misc)
 
-## AoF Tutorial
+## AoF Roadmap
 WIP
+
+## Experimental Features
+There are currently a few experimental features within AoF that might be hanging around in this Github. If you look through the branches, you might find a few! These include a bow rework (not sure if it'll actually be finished) and completely new modules with curio support! You are free to build these branches in your own IDE, but keep in mind that these features are not complete and are kind of boring at the moment.
