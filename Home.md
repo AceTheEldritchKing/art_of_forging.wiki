@@ -9,6 +9,8 @@ I will also be posting some AoF lore documentation and/or roadmaps, but I will s
 
 Stay safe and drink water :)
 
+### NOTE: THIS WIKI IS INCOMPLETE! There is going to be some stuff missing, so apologies in advance!
+
 ## List Of Available Modules
 * [Bow Staves](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Bow-Staves)
 * [Double Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Double-Modules)
