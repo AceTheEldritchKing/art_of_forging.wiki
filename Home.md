@@ -12,12 +12,12 @@ Stay safe and drink water :)
 ### NOTE: THIS WIKI IS INCOMPLETE! There is going to be some stuff missing, so apologies in advance!
 
 ## List Of Available Modules
+* [Armor Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Armor)
 * [Bow Staves](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Bow-Staves)
 * [Double Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Double-Modules)
 * [Single Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Single-Modules)
 * [Sword Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Sword-Modules)
 * [Crossbow Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Crossbow-Modules)
-* [Armor Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Armor)
 
 ## List Of Scrolls And Recipes
 * [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
