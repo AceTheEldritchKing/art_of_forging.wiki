@@ -17,6 +17,7 @@ Stay safe and drink water :)
 * [Single Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Single-Modules)
 * [Sword Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Sword-Modules)
 * [Crossbow Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Crossbow-Modules)
+* [Armor Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Armor)
 
 ## List Of Scrolls And Recipes
 * [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
