@@ -11,3 +11,4 @@ The quarterstaff is a blunt weapon for the single head modules. It can be crafte
 
 ### Cane Head
 The cane is a utility module for the single head modules. It can be crafted with two material items, and provides a flat speed boost (equivalent to Speed II) when held in the mainhand and is unlocked by default. The cane module also has the ability to stun, making it perfect for a quick getaway. It also provides a small amount of armor to the player when held.
+"Go go gadget blunt force trauma" - Oddsok
