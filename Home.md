@@ -23,7 +23,7 @@ Stay safe and drink water :)
 * [Scrolls](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Scrolls)
 
 ## Misc
-* [Custom Effects](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Effects)
+* [Custom Effects](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Custom-Effects)
 * [Items](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Items)
 
 ## AoF Roadmap
