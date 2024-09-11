@@ -8,3 +8,11 @@ The Compound string is a stronger variant of the normal crossbow bowstring modul
 
 ### Crossbow Sockets
 Crossbows now have the ability to be socketed by using the same materials used to socket other modules. These will often increase the durability, damage, or offer the intuit effect to the module. This also supports modded materials added in by Art of Forging
+
+### Burst Stave
+
+### Light Stave
+
+### Heavy Stave
+
+### Light Stock
