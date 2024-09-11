@@ -12,7 +12,7 @@ Stay safe and drink water :)
 ### NOTE: THIS WIKI IS INCOMPLETE! There is going to be some stuff missing, so apologies in advance!
 
 ## List Of Available Modules
-* [Modular Curios] (https://github.com/AceTheEldritchKing/art_of_forging/wiki/Modular-Curios)
+* [Modular Curios](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Items)
 * [Bow Staves](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Bow-Staves)
 * [Double Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Double-Modules)
 * [Single Modules](https://github.com/AceTheEldritchKing/art_of_forging/wiki/Single-Modules)
